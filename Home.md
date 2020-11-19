@@ -1,12 +1,11 @@
-* User Guides
+* User Guides (WIP)
   * Concepts
-* Developer Guides
+    * Products
+    * Marketplace Connectors
+* Developer Guides (WIP)
   * Testing
-  * Events
-  * Menus
-  * Routes
   * GUIDE: Creating a Bundle
-* Bundles
+* Official Bundles (WIP)
   * Ebay
   * Amazon
   * Woocommerce
