@@ -3,6 +3,8 @@
 * Developer Guides
   * Testing
   * Events
+  * Menus
+  * Routes
   * GUIDE: Creating a Bundle
 * RFCs
 
