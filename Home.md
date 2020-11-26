@@ -3,7 +3,7 @@
     * Products
     * Marketplace Connectors
 * Developer Guides (WIP)
-  * Architecture
+  * Events & Message Bus
   * Testing
   * Translations
   * Templates (Twig)
