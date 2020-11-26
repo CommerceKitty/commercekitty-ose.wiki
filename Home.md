@@ -5,6 +5,8 @@
 * Developer Guides (WIP)
   * Architecture
   * Testing
+  * Translations
+  * Templates (Twig)
   * GUIDE: Creating a Bundle
 * Official Bundles (WIP)
   * Ebay
