@@ -3,6 +3,7 @@
     * Products
     * Marketplace Connectors
 * Developer Guides (WIP)
+  * Architecture
   * Testing
   * GUIDE: Creating a Bundle
 * Official Bundles (WIP)
