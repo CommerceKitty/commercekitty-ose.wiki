@@ -1,7 +1,7 @@
 * User Guides (WIP)
   * Concepts
     * Products
-    * Marketplace Connectors
+    * Connectors / Integrations
 * Developer Guides (WIP)
   * Events & Message Bus
   * Testing
