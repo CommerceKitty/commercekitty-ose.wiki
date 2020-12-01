@@ -14,6 +14,8 @@
     * Listing Templates
   * Order Management
   * Dynamic Pricing
+  * Tags
+  * Reports
 * Developer Guides
   * Requirements
   * Install
