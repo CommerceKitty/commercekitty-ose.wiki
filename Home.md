@@ -1,4 +1,4 @@
-* User Guides (WIP)
+* User Guides
   * Server Requirements
   * Install
   * Configuration
@@ -14,13 +14,14 @@
     * Listing Templates
   * Order Management
   * Dynamic Pricing
-* Developer Guides (WIP)
+* Developer Guides
   * Events & Message, Query, Event Buses
   * Testing
   * Translations
   * Templates (Twig)
   * GUIDE: Creating a Bundle
-* Official Bundles (WIP)
+* Bundles
+  * [[Shopify|Bundle: Shopify]]
   * Ebay
   * Amazon
   * Woocommerce
