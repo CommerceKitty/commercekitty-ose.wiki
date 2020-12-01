@@ -1,5 +1,5 @@
 * User Guides
-  * Server Requirements
+  * Requirements
   * Install
   * Configuration
   * Deploy / Updates
@@ -15,19 +15,22 @@
   * Order Management
   * Dynamic Pricing
 * Developer Guides
+  * Requirements
+  * Install
+  * Configuration
+  * Core Concepts
   * Events & Message, Query, Event Buses
-  * Testing
-  * Translations
+  * [[Testing|Developer: Testing]]
+  * [[Translations|Developer: Translations]]
   * Templates (Twig)
-  * GUIDE: Creating a Bundle
-* Bundles
+  * [[Creating a Bundle|Developer Guide: Creating a Bundle]]
+* [[Bundles|Bundles]]
   * [[Shopify|Bundle: Shopify]]
-  * Ebay
-  * Amazon
-  * Woocommerce
-  * Magento
-  * ...
-* RFCs
+  * [[eBay|Bundle: eBay]]
+  * [[Amazon|Bundle: Amazon]]
+  * [[Woocommerce|Bundle: Woocommerce]]
+  * [[Magento|Bundle: Magento]]
+* [[RFCs|RFCs]]
 
 ---
 
