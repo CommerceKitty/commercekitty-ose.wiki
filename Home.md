@@ -2,9 +2,12 @@
   * Server Requirements
   * Install
   * Configuration
-  * Concepts
-    * Products
-    * Connectors / Integrations
+  * Deploy / Updates
+  * Core Concepts
+  * Products & Vendors
+  * Channels vs. Integrations
+  * Warehouses
+  * Inventory Management
 * Developer Guides (WIP)
   * Events & Message, Query, Event Buses
   * Testing
