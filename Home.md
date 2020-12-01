@@ -4,10 +4,16 @@
   * Configuration
   * Deploy / Updates
   * Core Concepts
-  * Products & Vendors
+  * Products
+    * Simple vs. Kits
+  * Vendors
   * Channels vs. Integrations
   * Warehouses
   * Inventory Management
+  * Listing Management
+    * Listing Templates
+  * Order Management
+  * Dynamic Pricing
 * Developer Guides (WIP)
   * Events & Message, Query, Event Buses
   * Testing
