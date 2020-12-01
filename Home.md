@@ -16,6 +16,7 @@
   * Dynamic Pricing
   * Tags
   * Reports
+  * Data Feeds
 * Developer Guides
   * Requirements
   * Install
