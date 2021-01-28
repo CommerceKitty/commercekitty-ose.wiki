@@ -22,7 +22,8 @@
   * Install
   * Configuration
   * Core Concepts
-  * Events & Message, Query, Event Buses
+  * [[Command, Query, & Event Buses|CQRS]]
+  * [[Events|Events]]
   * [[Testing|Developer: Testing]]
   * [[Translations|Developer: Translations]]
   * Templates (Twig)
